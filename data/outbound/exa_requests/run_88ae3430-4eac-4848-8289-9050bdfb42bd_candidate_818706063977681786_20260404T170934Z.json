@@ -1,0 +1,28 @@
+{
+  "payload_version": "v1",
+  "entity_type": "unresolved_account_candidate",
+  "candidate_id": 818706063977681786,
+  "candidate_company_name_raw": "Greenfield Partners",
+  "candidate_company_name_normalized": "greenfield partners",
+  "unresolved_actor_names": [
+    "Ori Blake"
+  ],
+  "supporting_signal_summary": {
+    "post_like": 2,
+    "post_comment": 2
+  },
+  "strongest_signal_type": "post_like",
+  "recent_signal_count": 4,
+  "contributing_event_count": 4,
+  "weak_match_reason": "No deterministic contact or account match found",
+  "source_social_event_ids": [
+    65,
+    47,
+    22,
+    4
+  ],
+  "research_goal": "Identify likely company identity, official domain, recent initiatives, and GTM-relevant context for unresolved account candidate review.",
+  "source_system": "social-attribution-engine",
+  "selection_bucket": "unresolved_account_candidates",
+  "selection_reason": "Unresolved company candidate with 4 signals in 30d window, 2 strong signals, strongest=post_like. Weak-match context: No deterministic contact or account match found"
+}

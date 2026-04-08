@@ -1,0 +1,283 @@
+crm_contact_id,crm_account_id,full_name,title,email,linkedin_url,phone,status
+CRM-C-1001,CRM-A-0001,Avery Nguyen,Field Marketing Manager,avery.nguyen@northstar-analytics.com,https://www.linkedin.com/in/avery-nguyen-1001,+1-415-555-0100,Active
+CRM-C-1003,CRM-A-0002,Taylor Garcia,Head of RevOps,taylor.garcia@summit-capital.com,https://www.linkedin.com/in/taylor-garcia-1003,+1-415-555-0102,Active
+CRM-C-1005,CRM-A-0003,Parker Rivera,Revenue Operations,parker.rivera@bluepeak-security.com,https://www.linkedin.com/in/parker-rivera-1005,+1-415-555-0104,Active
+CRM-C-1006,CRM-A-0003,Quinn Morris,SDR Manager,quinn.morris@bluepeak-security.com,https://www.linkedin.com/in/quinn-morris-1006,+1-415-555-0105,Active
+CRM-C-1007,CRM-A-0004,Morgan Walker,Marketing Manager,morgan.walker@velocity-logistics.com,https://www.linkedin.com/in/morgan-walker-1007,+1-415-555-0106,Active
+CRM-C-1009,CRM-A-0005,Reese Carter,Business Development,reese.carter@crescent-data.com,https://www.linkedin.com/in/reese-carter-1009,+1-415-555-0108,Active
+CRM-C-1011,CRM-A-0006,Logan Foster,Director of Sales,logan.foster@harbor-advisors.com,https://www.linkedin.com/in/logan-foster-1011,+1-415-555-0110,Active
+CRM-C-1012,CRM-A-0006,Harper Bennett,Growth Lead,harper.bennett@harbor-advisors.com,https://www.linkedin.com/in/harper-bennett-1012,+1-415-555-0111,Active
+CRM-C-1013,CRM-A-0007,Dana Kim,CFO,dana.kim@granite-industrial.com,https://www.linkedin.com/in/dana-kim-1013,+1-415-555-0112,Active
+CRM-C-1015,CRM-A-0008,Alex Wright,Product Manager,alex.wright@orbit-networks.com,https://www.linkedin.com/in/alex-wright-1015,+1-415-555-0114,Active
+CRM-C-1017,CRM-A-0009,Drew Vasquez,Growth Strategist,drew.vasquez@signal-energy.com,https://www.linkedin.com/in/drew-vasquez-1017,+1-415-555-0116,Active
+CRM-C-1018,CRM-A-0009,Blake Lee,Chief Revenue Officer,blake.lee@signal-energy.com,https://www.linkedin.com/in/blake-lee-1018,+1-415-555-0117,Active
+CRM-C-1019,CRM-A-0010,Cameron Brooks,Sales Operations Analyst,cameron.brooks@evergreen-retail.com,https://www.linkedin.com/in/cameron-brooks-1019,+1-415-555-0118,Active
+CRM-C-1020,CRM-A-0010,Devon Zhang,Digital Marketing Lead,devon.zhang@evergreen-retail.com,https://www.linkedin.com/in/devon-zhang-1020,+1-415-555-0119,Active
+CRM-C-1021,CRM-A-0011,Emery Murphy,COO,emery.murphy@apex-solutions.com,https://www.linkedin.com/in/emery-murphy-1021,+1-415-555-0120,Active
+CRM-C-1023,CRM-A-0012,Hayden Fisher,SDR Manager,hayden.fisher@nimbus-ai.com,https://www.linkedin.com/in/hayden-fisher-1023,+1-415-555-0122,Active
+CRM-C-1024,CRM-A-0012,Jesse Hoffman,VP Sales Ops,jesse.hoffman@nimbus-ai.com,https://www.linkedin.com/in/jesse-hoffman-1024,+1-415-555-0123,Active
+CRM-C-1025,CRM-A-0013,Kai Alvarez,Field Marketing Manager,kai.alvarez@terra-systems.com,https://www.linkedin.com/in/kai-alvarez-1025,+1-415-555-0124,Active
+CRM-C-1026,CRM-A-0013,Lane Sato,Product Manager,lane.sato@terra-systems.com,https://www.linkedin.com/in/lane-sato-1026,+1-415-555-0125,Active
+CRM-C-1027,CRM-A-0014,Micah Hart,Head of Growth,micah.hart@cloudbridge-cloud.com,https://www.linkedin.com/in/micah-hart-1027,+1-415-555-0126,Active
+CRM-C-1029,CRM-A-0015,Oakley Hayes,Marketing Analyst,oakley.hayes@pinnacle-group.com,https://www.linkedin.com/in/oakley-hayes-1029,+1-415-555-0128,Active
+CRM-C-1030,CRM-A-0015,Peyton Nakamura,Digital Marketing Lead,peyton.nakamura@pinnacle-group.com,https://www.linkedin.com/in/peyton-nakamura-1030,+1-415-555-0129,Active
+CRM-C-1031,CRM-A-0016,Regan Callahan,VP RevOps,regan.callahan@streamline-corp.com,https://www.linkedin.com/in/regan-callahan-1031,+1-415-555-0130,Active
+CRM-C-1033,CRM-A-0017,Tatum Singh,VP Sales Ops,tatum.singh@dataforge-technologies.com,https://www.linkedin.com/in/tatum-singh-1033,+1-415-555-0132,Active
+CRM-C-1034,CRM-A-0017,Val Johansson,Field Marketing Manager,val.johansson@dataforge-technologies.com,https://www.linkedin.com/in/val-johansson-1034,+1-415-555-0133,Active
+CRM-C-1035,CRM-A-0018,Wren Kowalski,SDR Manager,wren.kowalski@nova-labs.com,https://www.linkedin.com/in/wren-kowalski-1035,+1-415-555-0134,Active
+CRM-C-1037,CRM-A-0019,Arden Ivanov,Customer Success Lead,arden.ivanov@insightpeak-platforms.com,https://www.linkedin.com/in/arden-ivanov-1037,+1-415-555-0136,Active
+CRM-C-1038,CRM-A-0019,Blair Tanaka,RevOps Director,blair.tanaka@insightpeak-platforms.com,https://www.linkedin.com/in/blair-tanaka-1038,+1-415-555-0137,Active
+CRM-C-1039,CRM-A-0020,Charlie Schmidt,VP Sales Ops,charlie.schmidt@oceanbase-digital.com,https://www.linkedin.com/in/charlie-schmidt-1039,+1-415-555-0138,Active
+CRM-C-1041,CRM-A-0021,Eden Okafor,Performance Marketing Lead,eden.okafor@brightedge-dynamics.com,https://www.linkedin.com/in/eden-okafor-1041,+1-415-555-0140,Active
+CRM-C-1043,CRM-A-0022,Gray Moreau,Content Marketing Manager,gray.moreau@quantum-ventures.com,https://www.linkedin.com/in/gray-moreau-1043,+1-415-555-0142,Active
+CRM-C-1044,CRM-A-0022,Harley Petrov,Marketing Analyst,harley.petrov@quantum-ventures.com,https://www.linkedin.com/in/harley-petrov-1044,+1-415-555-0143,Active
+CRM-C-1045,CRM-A-0023,Indigo Costa,Marketing Manager,indigo.costa@helix-works.com,https://www.linkedin.com/in/indigo-costa-1045,+1-415-555-0144,Active
+CRM-C-1046,CRM-A-0023,Jules Becker,CMO,jules.becker@helix-works.com,https://www.linkedin.com/in/jules-becker-1046,+1-415-555-0145,Active
+CRM-C-1047,CRM-A-0024,Kendall Stein,SDR Manager,kendall.stein@vertex-health.com,https://www.linkedin.com/in/kendall-stein-1047,+1-415-555-0146,Active
+CRM-C-1049,CRM-A-0025,Marlowe Larsson,Channel Partner Manager,marlowe.larsson@clearpath-partners.com,https://www.linkedin.com/in/marlowe-larsson-1049,+1-415-555-0148,Active
+CRM-C-1050,CRM-A-0025,Nico Choi,Marketing Manager,nico.choi@clearpath-partners.com,https://www.linkedin.com/in/nico-choi-1050,+1-415-555-0149,Active
+CRM-C-1051,CRM-A-0026,Onyx Dubois,VP Product Marketing,onyx.dubois@ironclad-studios.com,https://www.linkedin.com/in/onyx-dubois-1051,+1-415-555-0150,Active
+CRM-C-1053,CRM-A-0027,Remy Russo,Sales Operations Analyst,remy.russo@cascade-innovations.com,https://www.linkedin.com/in/remy-russo-1053,+1-415-555-0152,Active
+CRM-C-1054,CRM-A-0027,Shea Mendez,Director of Sales,shea.mendez@cascade-innovations.com,https://www.linkedin.com/in/shea-mendez-1054,+1-415-555-0153,Active
+CRM-C-1055,CRM-A-0028,Toby Kang,Field Marketing Manager,toby.kang@meridian-research.com,https://www.linkedin.com/in/toby-kang-1055,+1-415-555-0154,Active
+CRM-C-1056,CRM-A-0028,Uma Eriksson,CMO,uma.eriksson@meridian-research.com,https://www.linkedin.com/in/uma-eriksson-1056,+1-415-555-0155,Active
+CRM-C-1057,CRM-A-0029,Winter Volkov,Growth Lead,winter.volkov@crimson-software.com,https://www.linkedin.com/in/winter-volkov-1057,+1-415-555-0156,Active
+CRM-C-1058,CRM-A-0029,Xen Suzuki,Senior Growth Manager,xen.suzuki@crimson-software.com,https://www.linkedin.com/in/xen-suzuki-1058,+1-415-555-0157,Active
+CRM-C-1059,CRM-A-0030,Yael Tran,Growth Lead,yael.tran@sapphire-services.com,https://www.linkedin.com/in/yael-tran-1059,+1-415-555-0158,Active
+CRM-C-1061,CRM-A-0031,Aiden Wu,Account Manager,aiden.wu@ember-analytics.com,https://www.linkedin.com/in/aiden-wu-1061,+1-415-555-0160,Active
+CRM-C-1062,CRM-A-0031,Brynn Huang,Head of Growth,brynn.huang@ember-analytics.com,https://www.linkedin.com/in/brynn-huang-1062,+1-415-555-0161,Active
+CRM-C-1063,CRM-A-0032,Cleo Lin,GTM Strategist,cleo.lin@frost-capital.com,https://www.linkedin.com/in/cleo-lin-1063,+1-415-555-0162,Active
+CRM-C-1065,CRM-A-0033,Ellis Zhou,Account Manager,ellis.zhou@cobalt-security.com,https://www.linkedin.com/in/ellis-zhou-1065,+1-415-555-0164,Active
+CRM-C-1066,CRM-A-0033,Fern Xu,VP RevOps,fern.xu@cobalt-security.com,https://www.linkedin.com/in/fern-xu-1066,+1-415-555-0165,Active
+CRM-C-1067,CRM-A-0034,Greer Sun,Marketing Lead,greer.sun@zenith-logistics.com,https://www.linkedin.com/in/greer-sun-1067,+1-415-555-0166,Active
+CRM-C-1068,CRM-A-0034,Holland Ma,Marketing Manager,holland.ma@zenith-logistics.com,https://www.linkedin.com/in/holland-ma-1068,+1-415-555-0167,Active
+CRM-C-1069,CRM-A-0035,Ivory Hu,CFO,ivory.hu@atlas-data.com,https://www.linkedin.com/in/ivory-hu-1069,+1-415-555-0168,Active
+CRM-C-1071,CRM-A-0036,Kit He,SDR Manager,kit.he@prism-advisors.com,https://www.linkedin.com/in/kit-he-1071,+1-415-555-0170,Active
+CRM-C-1073,CRM-A-0037,Milan Li,Channel Partner Manager,milan.li@anchor-industrial.com,https://www.linkedin.com/in/milan-li-1073,+1-415-555-0172,Active
+CRM-C-1074,CRM-A-0037,Nash Zhao,SDR Manager,nash.zhao@anchor-industrial.com,https://www.linkedin.com/in/nash-zhao-1074,+1-415-555-0173,Active
+CRM-C-1075,CRM-A-0038,Ori Deng,VP RevOps,ori.deng@ridge-networks.com,https://www.linkedin.com/in/ori-deng-1075,+1-415-555-0174,Active
+CRM-C-1077,CRM-A-0039,Raine Luo,Director Demand Gen,raine.luo@beacon-energy.com,https://www.linkedin.com/in/raine-luo-1077,+1-415-555-0176,Active
+CRM-C-1078,CRM-A-0039,Sloane Xie,Revenue Manager,sloane.xie@beacon-energy.com,https://www.linkedin.com/in/sloane-xie-1078,+1-415-555-0177,Active
+CRM-C-1079,CRM-A-0040,True Song,Account Manager,true.song@forge-retail.com,https://www.linkedin.com/in/true-song-1079,+1-415-555-0178,Active
+CRM-C-1080,CRM-A-0040,Vesper Nguyen,Revenue Operations,vesper.nguyen@forge-retail.com,https://www.linkedin.com/in/vesper-nguyen-1080,+1-415-555-0179,Active
+CRM-C-1081,CRM-A-0041,Avery Patel,Account Manager,avery.patel@lunar-solutions.com,https://www.linkedin.com/in/avery-patel-1081,+1-415-555-0180,Active
+CRM-C-1082,CRM-A-0041,Jordan Garcia,Product Manager,jordan.garcia@lunar-solutions.com,https://www.linkedin.com/in/jordan-garcia-1082,+1-415-555-0181,Active
+CRM-C-1083,CRM-A-0042,Taylor Chen,Sales Operations Analyst,taylor.chen@stratos-ai.com,https://www.linkedin.com/in/taylor-chen-1083,+1-415-555-0182,Active
+CRM-C-1085,CRM-A-0043,Parker Morris,VP Sales Ops,parker.morris@pacific-systems.com,https://www.linkedin.com/in/parker-morris-1085,+1-415-555-0184,Active
+CRM-C-1087,CRM-A-0044,Morgan Reed,Head of Growth,morgan.reed@sterling-cloud.com,https://www.linkedin.com/in/morgan-reed-1087,+1-415-555-0186,Active
+CRM-C-1089,CRM-A-0045,Reese Diaz,Growth Strategist,reese.diaz@vanguard-group.com,https://www.linkedin.com/in/reese-diaz-1089,+1-415-555-0188,Active
+CRM-C-1090,CRM-A-0045,Skyler Foster,SDR Manager,skyler.foster@vanguard-group.com,https://www.linkedin.com/in/skyler-foster-1090,+1-415-555-0189,Active
+CRM-C-1091,CRM-A-0046,Logan Bennett,SDR Manager,logan.bennett@eclipse-corp.com,https://www.linkedin.com/in/logan-bennett-1091,+1-415-555-0190,Active
+CRM-C-1093,CRM-A-0047,Dana O'Connor,Growth Strategist,dana.o'connor@polaris-technologies.com,https://www.linkedin.com/in/dana-oconnor-1093,+1-415-555-0192,Active
+CRM-C-1094,CRM-A-0047,Sam Wright,RevOps Director,sam.wright@polaris-technologies.com,https://www.linkedin.com/in/sam-wright-1094,+1-415-555-0193,Active
+CRM-C-1095,CRM-A-0048,Alex Santos,Channel Partner Manager,alex.santos@onyx-labs.com,https://www.linkedin.com/in/alex-santos-1095,+1-415-555-0194,Active
+CRM-C-1096,CRM-A-0048,Jamie Vasquez,Demand Gen Manager,jamie.vasquez@onyx-labs.com,https://www.linkedin.com/in/jamie-vasquez-1096,+1-415-555-0195,Active
+CRM-C-1097,CRM-A-0049,Drew Lee,VP Marketing,drew.lee@tidal-platforms.com,https://www.linkedin.com/in/drew-lee-1097,+1-415-555-0196,Active
+CRM-C-1099,CRM-A-0050,Cameron Zhang,CFO,cameron.zhang@radiant-digital.com,https://www.linkedin.com/in/cameron-zhang-1099,+1-415-555-0198,Active
+CRM-C-1101,CRM-A-0051,Emery Wells,Account Manager,emery.wells@horizon-dynamics.com,https://www.linkedin.com/in/emery-wells-1101,+1-415-555-0200,Active
+CRM-C-1102,CRM-A-0051,Finley Fisher,Marketing Lead,finley.fisher@horizon-dynamics.com,https://www.linkedin.com/in/finley-fisher-1102,+1-415-555-0201,Active
+CRM-C-1103,CRM-A-0052,Hayden Hoffman,VP Sales Ops,hayden.hoffman@arrow-ventures.com,https://www.linkedin.com/in/hayden-hoffman-1103,+1-415-555-0202,Active
+CRM-C-1104,CRM-A-0052,Jesse Alvarez,Sales Operations Analyst,jesse.alvarez@arrow-ventures.com,https://www.linkedin.com/in/jesse-alvarez-1104,+1-415-555-0203,Active
+CRM-C-1105,CRM-A-0053,Kai Sato,Digital Marketing Lead,kai.sato@nexus-works.com,https://www.linkedin.com/in/kai-sato-1105,+1-415-555-0204,Active
+CRM-C-1107,CRM-A-0054,Micah Romano,ABM Manager,micah.romano@mosaic-health.com,https://www.linkedin.com/in/micah-romano-1107,+1-415-555-0206,Active
+CRM-C-1108,CRM-A-0054,Noel Hayes,Sales Operations Analyst,noel.hayes@mosaic-health.com,https://www.linkedin.com/in/noel-hayes-1108,+1-415-555-0207,Active
+CRM-C-1109,CRM-A-0055,Oakley Nakamura,Channel Partner Manager,oakley.nakamura@sable-partners.com,https://www.linkedin.com/in/oakley-nakamura-1109,+1-415-555-0208,Active
+CRM-C-1111,CRM-A-0056,Regan Park,VP Product Marketing,regan.park@opal-studios.com,https://www.linkedin.com/in/regan-park-1111,+1-415-555-0210,Active
+CRM-C-1112,CRM-A-0056,Sage Singh,Customer Success Lead,sage.singh@opal-studios.com,https://www.linkedin.com/in/sage-singh-1112,+1-415-555-0211,Active
+CRM-C-1113,CRM-A-0057,Tatum Johansson,Director of Sales,tatum.johansson@flint-innovations.com,https://www.linkedin.com/in/tatum-johansson-1113,+1-415-555-0212,Active
+CRM-C-1115,CRM-A-0058,Wren Fernandez,Business Development,wren.fernandez@sequoia-research.com,https://www.linkedin.com/in/wren-fernandez-1115,+1-415-555-0214,Active
+CRM-C-1117,CRM-A-0059,Arden Tanaka,CMO,arden.tanaka@coral-software.com,https://www.linkedin.com/in/arden-tanaka-1117,+1-415-555-0216,Active
+CRM-C-1119,CRM-A-0060,Charlie Andersen,Revenue Manager,charlie.andersen@ember-services.com,https://www.linkedin.com/in/charlie-andersen-1119,+1-415-555-0218,Active
+CRM-C-1121,CRM-A-0061,Eden Liu,Business Development,eden.liu@axiom-analytics.com,https://www.linkedin.com/in/eden-liu-1121,+1-415-555-0220,Active
+CRM-C-1123,CRM-A-0062,Gray Petrov,Chief Revenue Officer,gray.petrov@keystone-capital.com,https://www.linkedin.com/in/gray-petrov-1123,+1-415-555-0222,Active
+CRM-C-1125,CRM-A-0063,Indigo Becker,CMO,indigo.becker@basalt-security.com,https://www.linkedin.com/in/indigo-becker-1125,+1-415-555-0224,Active
+CRM-C-1127,CRM-A-0064,Kendall Novak,Product Manager,kendall.novak@aether-logistics.com,https://www.linkedin.com/in/kendall-novak-1127,+1-415-555-0226,Active
+CRM-C-1128,CRM-A-0064,Linden Larsson,Content Marketing Manager,linden.larsson@aether-logistics.com,https://www.linkedin.com/in/linden-larsson-1128,+1-415-555-0227,Active
+CRM-C-1129,CRM-A-0065,Marlowe Choi,VP Sales Ops,marlowe.choi@zephyr-data.com,https://www.linkedin.com/in/marlowe-choi-1129,+1-415-555-0228,Active
+CRM-C-1131,CRM-A-0066,Onyx Yamamoto,Digital Marketing Lead,onyx.yamamoto@quartz-advisors.com,https://www.linkedin.com/in/onyx-yamamoto-1131,+1-415-555-0230,Active
+CRM-C-1133,CRM-A-0067,Remy Mendez,VP RevOps,remy.mendez@lumen-industrial.com,https://www.linkedin.com/in/remy-mendez-1133,+1-415-555-0232,Active
+CRM-C-1134,CRM-A-0067,Shea Kang,Revenue Operations,shea.kang@lumen-industrial.com,https://www.linkedin.com/in/shea-kang-1134,+1-415-555-0233,Active
+CRM-C-1135,CRM-A-0068,Toby Eriksson,Marketing Lead,toby.eriksson@cirrus-networks.com,https://www.linkedin.com/in/toby-eriksson-1135,+1-415-555-0234,Active
+CRM-C-1137,CRM-A-0069,Winter Suzuki,Account Manager,winter.suzuki@borealis-energy.com,https://www.linkedin.com/in/winter-suzuki-1137,+1-415-555-0236,Active
+CRM-C-1139,CRM-A-0070,Yael Lam,VP RevOps,yael.lam@solstice-retail.com,https://www.linkedin.com/in/yael-lam-1139,+1-415-555-0238,Active
+CRM-C-1141,CRM-A-0071,Aiden Huang,VP RevOps,aiden.huang@northstar-cloud.com,https://www.linkedin.com/in/aiden-huang-1141,+1-415-555-0240,Active
+CRM-C-1143,CRM-A-0072,Cleo Yang,Field Marketing Manager,cleo.yang@summit-dynamics.com,https://www.linkedin.com/in/cleo-yang-1143,+1-415-555-0242,Active
+CRM-C-1144,CRM-A-0072,Dane Zhou,VP Product Marketing,dane.zhou@summit-dynamics.com,https://www.linkedin.com/in/dane-zhou-1144,+1-415-555-0243,Active
+CRM-C-1145,CRM-A-0073,Ellis Xu,Product Manager,ellis.xu@bluepeak-research.com,https://www.linkedin.com/in/ellis-xu-1145,+1-415-555-0244,Active
+CRM-C-1146,CRM-A-0073,Fern Sun,Customer Success Lead,fern.sun@bluepeak-research.com,https://www.linkedin.com/in/fern-sun-1146,+1-415-555-0245,Active
+CRM-C-1147,CRM-A-0074,Greer Ma,Brand Manager,greer.ma@velocity-data.com,https://www.linkedin.com/in/greer-ma-1147,+1-415-555-0246,Active
+CRM-C-1149,CRM-A-0075,Ivory Guo,Marketing Analyst,ivory.guo@crescent-ai.com,https://www.linkedin.com/in/ivory-guo-1149,+1-415-555-0248,Active
+CRM-C-1151,CRM-A-0076,Kit Wang,Brand Manager,kit.wang@harbor-platforms.com,https://www.linkedin.com/in/kit-wang-1151,+1-415-555-0250,Active
+CRM-C-1153,CRM-A-0077,Milan Zhao,VP RevOps,milan.zhao@granite-studios.com,https://www.linkedin.com/in/milan-zhao-1153,+1-415-555-0252,Active
+CRM-C-1154,CRM-A-0077,Nash Deng,VP Product Marketing,nash.deng@granite-studios.com,https://www.linkedin.com/in/nash-deng-1154,+1-415-555-0253,Active
+CRM-C-1155,CRM-A-0078,Ori Feng,Product Manager,ori.feng@orbit-security.com,https://www.linkedin.com/in/ori-feng-1155,+1-415-555-0254,Active
+CRM-C-1156,CRM-A-0078,Pax Luo,Marketing Lead,pax.luo@orbit-security.com,https://www.linkedin.com/in/pax-luo-1156,+1-415-555-0255,Active
+CRM-C-1157,CRM-A-0079,Raine Xie,VP Product Marketing,raine.xie@signal-retail.com,https://www.linkedin.com/in/raine-xie-1157,+1-415-555-0256,Active
+CRM-C-1159,CRM-A-0080,True Nguyen,Senior Growth Manager,true.nguyen@evergreen-technologies.com,https://www.linkedin.com/in/true-nguyen-1159,+1-415-555-0258,Active
+CRM-C-1161,CRM-A-0081,Avery Garcia,Demand Gen Manager,avery.garcia@apex-health.com,https://www.linkedin.com/in/avery-garcia-1161,+1-415-555-0260,Active
+CRM-C-1163,CRM-A-0082,Taylor Rivera,Senior Growth Manager,taylor.rivera@nimbus-analytics.com,https://www.linkedin.com/in/taylor-rivera-1163,+1-415-555-0262,Active
+CRM-C-1165,CRM-A-0083,Parker Walker,CMO,parker.walker@terra-networks.com,https://www.linkedin.com/in/parker-walker-1165,+1-415-555-0264,Active
+CRM-C-1167,CRM-A-0084,Morgan Carter,Content Marketing Manager,morgan.carter@cloudbridge-group.com,https://www.linkedin.com/in/morgan-carter-1167,+1-415-555-0266,Active
+CRM-C-1169,CRM-A-0085,Reese Foster,Marketing Lead,reese.foster@pinnacle-ventures.com,https://www.linkedin.com/in/reese-foster-1169,+1-415-555-0268,Active
+CRM-C-1170,CRM-A-0085,Skyler Bennett,SDR Manager,skyler.bennett@pinnacle-ventures.com,https://www.linkedin.com/in/skyler-bennett-1170,+1-415-555-0269,Active
+CRM-C-1171,CRM-A-0086,Logan Kim,CFO,logan.kim@streamline-software.com,https://www.linkedin.com/in/logan-kim-1171,+1-415-555-0270,Active
+CRM-C-1173,CRM-A-0087,Dana Wright,Customer Success Lead,dana.wright@dataforge-advisors.com,https://www.linkedin.com/in/dana-wright-1173,+1-415-555-0272,Active
+CRM-C-1175,CRM-A-0088,Alex Vasquez,Sales Operations Analyst,alex.vasquez@nova-systems.com,https://www.linkedin.com/in/alex-vasquez-1175,+1-415-555-0274,Active
+CRM-C-1177,CRM-A-0089,Drew Brooks,COO,drew.brooks@insightpeak-digital.com,https://www.linkedin.com/in/drew-brooks-1177,+1-415-555-0276,Active
+CRM-C-1179,CRM-A-0090,Cameron Murphy,GTM Strategist,cameron.murphy@oceanbase-innovations.com,https://www.linkedin.com/in/cameron-murphy-1179,+1-415-555-0278,Active
+CRM-C-1181,CRM-A-0091,Emery Fisher,Brand Manager,emery.fisher@brightedge-logistics.com,https://www.linkedin.com/in/emery-fisher-1181,+1-415-555-0280,Active
+CRM-C-1183,CRM-A-0092,Hayden Alvarez,Growth Lead,hayden.alvarez@quantum-solutions.com,https://www.linkedin.com/in/hayden-alvarez-1183,+1-415-555-0282,Active
+CRM-C-1185,CRM-A-0093,Kai Hart,Senior Growth Manager,kai.hart@helix-labs.com,https://www.linkedin.com/in/kai-hart-1185,+1-415-555-0284,Active
+CRM-C-1187,CRM-A-0094,Micah Hayes,Growth Lead,micah.hayes@vertex-partners.com,https://www.linkedin.com/in/micah-hayes-1187,+1-415-555-0286,Active
+CRM-C-1188,CRM-A-0094,Noel Nakamura,VP Product Marketing,noel.nakamura@vertex-partners.com,https://www.linkedin.com/in/noel-nakamura-1188,+1-415-555-0287,Active
+CRM-C-1189,CRM-A-0095,Oakley Callahan,Brand Manager,oakley.callahan@clearpath-capital.com,https://www.linkedin.com/in/oakley-callahan-1189,+1-415-555-0288,Active
+CRM-C-1191,CRM-A-0096,Regan Singh,Chief Revenue Officer,regan.singh@ironclad-energy.com,https://www.linkedin.com/in/regan-singh-1191,+1-415-555-0290,Active
+CRM-C-1193,CRM-A-0097,Tatum Kowalski,Brand Manager,tatum.kowalski@cascade-corp.com,https://www.linkedin.com/in/tatum-kowalski-1193,+1-415-555-0292,Active
+CRM-C-1195,CRM-A-0098,Wren Ivanov,Brand Manager,wren.ivanov@meridian-works.com,https://www.linkedin.com/in/wren-ivanov-1195,+1-415-555-0294,Active
+CRM-C-1197,CRM-A-0099,Arden Schmidt,Content Marketing Manager,arden.schmidt@crimson-services.com,https://www.linkedin.com/in/arden-schmidt-1197,+1-415-555-0296,Active
+CRM-C-1199,CRM-A-0100,Charlie Okafor,Director of Sales,charlie.okafor@sapphire-industrial.com,https://www.linkedin.com/in/charlie-okafor-1199,+1-415-555-0298,Active
+CRM-C-1200,CRM-A-0100,Darcy Liu,Performance Marketing Lead,darcy.liu@sapphire-industrial.com,https://www.linkedin.com/in/darcy-liu-1200,+1-415-555-0299,Active
+CRM-C-1201,CRM-A-0101,Eden Moreau,Business Development,eden.moreau@ember-cloud.com,https://www.linkedin.com/in/eden-moreau-1201,+1-415-555-0300,Active
+CRM-C-1203,CRM-A-0102,Gray Costa,Content Marketing Manager,gray.costa@frost-dynamics.com,https://www.linkedin.com/in/gray-costa-1203,+1-415-555-0302,Active
+CRM-C-1204,CRM-A-0102,Harley Becker,Head of Partnerships,harley.becker@frost-dynamics.com,https://www.linkedin.com/in/harley-becker-1204,+1-415-555-0303,Active
+CRM-C-1205,CRM-A-0103,Indigo Stein,Field Marketing Manager,indigo.stein@cobalt-research.com,https://www.linkedin.com/in/indigo-stein-1205,+1-415-555-0304,Active
+CRM-C-1207,CRM-A-0104,Kendall Larsson,Account Manager,kendall.larsson@zenith-data.com,https://www.linkedin.com/in/kendall-larsson-1207,+1-415-555-0306,Active
+CRM-C-1209,CRM-A-0105,Marlowe Dubois,Business Development,marlowe.dubois@atlas-ai.com,https://www.linkedin.com/in/marlowe-dubois-1209,+1-415-555-0308,Active
+CRM-C-1210,CRM-A-0105,Nico Yamamoto,Business Development,nico.yamamoto@atlas-ai.com,https://www.linkedin.com/in/nico-yamamoto-1210,+1-415-555-0309,Active
+CRM-C-1211,CRM-A-0106,Onyx Russo,Head of Partnerships,onyx.russo@prism-platforms.com,https://www.linkedin.com/in/onyx-russo-1211,+1-415-555-0310,Active
+CRM-C-1212,CRM-A-0106,Phoenix Mendez,Marketing Manager,phoenix.mendez@prism-platforms.com,https://www.linkedin.com/in/phoenix-mendez-1212,+1-415-555-0311,Active
+CRM-C-1213,CRM-A-0107,Remy Kang,Digital Marketing Lead,remy.kang@anchor-studios.com,https://www.linkedin.com/in/remy-kang-1213,+1-415-555-0312,Active
+CRM-C-1214,CRM-A-0107,Shea Eriksson,VP Sales Ops,shea.eriksson@anchor-studios.com,https://www.linkedin.com/in/shea-eriksson-1214,+1-415-555-0313,Active
+CRM-C-1215,CRM-A-0108,Toby Volkov,Field Marketing Manager,toby.volkov@ridge-security.com,https://www.linkedin.com/in/toby-volkov-1215,+1-415-555-0314,Active
+CRM-C-1216,CRM-A-0108,Uma Suzuki,Business Development,uma.suzuki@ridge-security.com,https://www.linkedin.com/in/uma-suzuki-1216,+1-415-555-0315,Active
+CRM-C-1217,CRM-A-0109,Winter Tran,Director of Sales,winter.tran@beacon-retail.com,https://www.linkedin.com/in/winter-tran-1217,+1-415-555-0316,Active
+CRM-C-1218,CRM-A-0109,Xen Lam,COO,xen.lam@beacon-retail.com,https://www.linkedin.com/in/xen-lam-1218,+1-415-555-0317,Active
+CRM-C-1219,CRM-A-0110,Yael Wu,Marketing Lead,yael.wu@forge-technologies.com,https://www.linkedin.com/in/yael-wu-1219,+1-415-555-0318,Active
+CRM-C-1221,CRM-A-0111,Aiden Lin,ABM Manager,aiden.lin@lunar-health.com,https://www.linkedin.com/in/aiden-lin-1221,+1-415-555-0320,Active
+CRM-C-1223,CRM-A-0112,Cleo Zhou,Brand Manager,cleo.zhou@stratos-analytics.com,https://www.linkedin.com/in/cleo-zhou-1223,+1-415-555-0322,Active
+CRM-C-1224,CRM-A-0112,Dane Xu,Digital Marketing Lead,dane.xu@stratos-analytics.com,https://www.linkedin.com/in/dane-xu-1224,+1-415-555-0323,Active
+CRM-C-1225,CRM-A-0113,Ellis Sun,Director of Sales,ellis.sun@pacific-networks.com,https://www.linkedin.com/in/ellis-sun-1225,+1-415-555-0324,Active
+CRM-C-1227,CRM-A-0114,Greer Hu,SDR Manager,greer.hu@sterling-group.com,https://www.linkedin.com/in/greer-hu-1227,+1-415-555-0326,Active
+CRM-C-1229,CRM-A-0115,Ivory He,Account Manager,ivory.he@vanguard-ventures.com,https://www.linkedin.com/in/ivory-he-1229,+1-415-555-0328,Active
+CRM-C-1231,CRM-A-0116,Kit Li,Chief Revenue Officer,kit.li@eclipse-software.com,https://www.linkedin.com/in/kit-li-1231,+1-415-555-0330,Active
+CRM-C-1232,CRM-A-0116,Lyric Zhao,Product Manager,lyric.zhao@eclipse-software.com,https://www.linkedin.com/in/lyric-zhao-1232,+1-415-555-0331,Active
+CRM-C-1233,CRM-A-0117,Milan Deng,Revenue Manager,milan.deng@polaris-advisors.com,https://www.linkedin.com/in/milan-deng-1233,+1-415-555-0332,Active
+CRM-C-1234,CRM-A-0117,Nash Feng,COO,nash.feng@polaris-advisors.com,https://www.linkedin.com/in/nash-feng-1234,+1-415-555-0333,Active
+CRM-C-1235,CRM-A-0118,Ori Luo,Director Demand Gen,ori.luo@onyx-systems.com,https://www.linkedin.com/in/ori-luo-1235,+1-415-555-0334,Active
+CRM-C-1237,CRM-A-0119,Raine Song,Content Marketing Manager,raine.song@tidal-digital.com,https://www.linkedin.com/in/raine-song-1237,+1-415-555-0336,Active
+CRM-C-1239,CRM-A-0120,True Patel,VP Product Marketing,true.patel@radiant-innovations.com,https://www.linkedin.com/in/true-patel-1239,+1-415-555-0338,Active
+CRM-C-1241,CRM-A-0121,Avery Chen,COO,avery.chen@horizon-logistics.com,https://www.linkedin.com/in/avery-chen-1241,+1-415-555-0340,Active
+CRM-C-1242,CRM-A-0121,Jordan Rivera,Chief Revenue Officer,jordan.rivera@horizon-logistics.com,https://www.linkedin.com/in/jordan-rivera-1242,+1-415-555-0341,Active
+CRM-C-1243,CRM-A-0122,Taylor Morris,Head of Growth,taylor.morris@arrow-solutions.com,https://www.linkedin.com/in/taylor-morris-1243,+1-415-555-0342,Active
+CRM-C-1245,CRM-A-0123,Parker Reed,Channel Partner Manager,parker.reed@nexus-labs.com,https://www.linkedin.com/in/parker-reed-1245,+1-415-555-0344,Active
+CRM-C-1246,CRM-A-0123,Quinn Carter,Growth Strategist,quinn.carter@nexus-labs.com,https://www.linkedin.com/in/quinn-carter-1246,+1-415-555-0345,Active
+CRM-C-1247,CRM-A-0124,Morgan Diaz,Demand Gen Manager,morgan.diaz@mosaic-partners.com,https://www.linkedin.com/in/morgan-diaz-1247,+1-415-555-0346,Active
+CRM-C-1249,CRM-A-0125,Reese Bennett,Sales Operations Analyst,reese.bennett@sable-capital.com,https://www.linkedin.com/in/reese-bennett-1249,+1-415-555-0348,Active
+CRM-C-1251,CRM-A-0126,Logan O'Connor,Brand Manager,logan.o'connor@opal-energy.com,https://www.linkedin.com/in/logan-oconnor-1251,+1-415-555-0350,Active
+CRM-C-1252,CRM-A-0126,Harper Wright,Content Marketing Manager,harper.wright@opal-energy.com,https://www.linkedin.com/in/harper-wright-1252,+1-415-555-0351,Active
+CRM-C-1253,CRM-A-0127,Dana Santos,VP RevOps,dana.santos@flint-corp.com,https://www.linkedin.com/in/dana-santos-1253,+1-415-555-0352,Active
+CRM-C-1255,CRM-A-0128,Alex Lee,Sales Operations Analyst,alex.lee@sequoia-works.com,https://www.linkedin.com/in/alex-lee-1255,+1-415-555-0354,Active
+CRM-C-1256,CRM-A-0128,Jamie Brooks,Growth Lead,jamie.brooks@sequoia-works.com,https://www.linkedin.com/in/jamie-brooks-1256,+1-415-555-0355,Active
+CRM-C-1257,CRM-A-0129,Drew Zhang,GTM Strategist,drew.zhang@coral-services.com,https://www.linkedin.com/in/drew-zhang-1257,+1-415-555-0356,Active
+CRM-C-1258,CRM-A-0129,Blake Murphy,CFO,blake.murphy@coral-services.com,https://www.linkedin.com/in/blake-murphy-1258,+1-415-555-0357,Active
+CRM-C-1259,CRM-A-0130,Cameron Wells,VP Marketing,cameron.wells@ember-industrial.com,https://www.linkedin.com/in/cameron-wells-1259,+1-415-555-0358,Active
+CRM-C-1260,CRM-A-0130,Devon Fisher,Product Manager,devon.fisher@ember-industrial.com,https://www.linkedin.com/in/devon-fisher-1260,+1-415-555-0359,Active
+CRM-C-1261,CRM-A-0131,Emery Hoffman,Demand Gen Manager,emery.hoffman@axiom-cloud.com,https://www.linkedin.com/in/emery-hoffman-1261,+1-415-555-0360,Active
+CRM-C-1262,CRM-A-0131,Finley Alvarez,VP Marketing,finley.alvarez@axiom-cloud.com,https://www.linkedin.com/in/finley-alvarez-1262,+1-415-555-0361,Active
+CRM-C-1263,CRM-A-0132,Hayden Sato,Content Marketing Manager,hayden.sato@keystone-dynamics.com,https://www.linkedin.com/in/hayden-sato-1263,+1-415-555-0362,Active
+CRM-C-1265,CRM-A-0133,Kai Romano,Customer Success Lead,kai.romano@basalt-research.com,https://www.linkedin.com/in/kai-romano-1265,+1-415-555-0364,Active
+CRM-C-1267,CRM-A-0134,Micah Nakamura,Head of RevOps,micah.nakamura@aether-data.com,https://www.linkedin.com/in/micah-nakamura-1267,+1-415-555-0366,Active
+CRM-C-1268,CRM-A-0134,Noel Callahan,CMO,noel.callahan@aether-data.com,https://www.linkedin.com/in/noel-callahan-1268,+1-415-555-0367,Active
+CRM-C-1269,CRM-A-0135,Oakley Park,Growth Strategist,oakley.park@zephyr-ai.com,https://www.linkedin.com/in/oakley-park-1269,+1-415-555-0368,Active
+CRM-C-1270,CRM-A-0135,Peyton Singh,Digital Marketing Lead,peyton.singh@zephyr-ai.com,https://www.linkedin.com/in/peyton-singh-1270,+1-415-555-0369,Active
+CRM-C-1271,CRM-A-0136,Regan Johansson,SDR Manager,regan.johansson@quartz-platforms.com,https://www.linkedin.com/in/regan-johansson-1271,+1-415-555-0370,Active
+CRM-C-1273,CRM-A-0137,Tatum Fernandez,Sales Operations Analyst,tatum.fernandez@lumen-studios.com,https://www.linkedin.com/in/tatum-fernandez-1273,+1-415-555-0372,Active
+CRM-C-1275,CRM-A-0138,Wren Tanaka,VP Product Marketing,wren.tanaka@cirrus-security.com,https://www.linkedin.com/in/wren-tanaka-1275,+1-415-555-0374,Active
+CRM-C-1276,CRM-A-0138,Zion Schmidt,VP Sales Ops,zion.schmidt@cirrus-security.com,https://www.linkedin.com/in/zion-schmidt-1276,+1-415-555-0375,Active
+CRM-C-1277,CRM-A-0139,Arden Andersen,CMO,arden.andersen@borealis-retail.com,https://www.linkedin.com/in/arden-andersen-1277,+1-415-555-0376,Active
+CRM-C-1279,CRM-A-0140,Charlie Liu,SDR Manager,charlie.liu@solstice-technologies.com,https://www.linkedin.com/in/charlie-liu-1279,+1-415-555-0378,Active
+CRM-C-1280,CRM-A-0140,Darcy Moreau,CMO,darcy.moreau@solstice-technologies.com,https://www.linkedin.com/in/darcy-moreau-1280,+1-415-555-0379,Active
+CRM-C-1281,CRM-A-0141,Eden Petrov,COO,eden.petrov@northstar-health.com,https://www.linkedin.com/in/eden-petrov-1281,+1-415-555-0380,Active
+CRM-C-1282,CRM-A-0141,Frankie Costa,Marketing Manager,frankie.costa@northstar-health.com,https://www.linkedin.com/in/frankie-costa-1282,+1-415-555-0381,Active
+CRM-C-1283,CRM-A-0142,Gray Becker,Channel Partner Manager,gray.becker@summit-analytics.com,https://www.linkedin.com/in/gray-becker-1283,+1-415-555-0382,Active
+CRM-C-1285,CRM-A-0143,Indigo Novak,Marketing Lead,indigo.novak@bluepeak-networks.com,https://www.linkedin.com/in/indigo-novak-1285,+1-415-555-0384,Active
+CRM-C-1287,CRM-A-0144,Kendall Choi,Head of RevOps,kendall.choi@velocity-group.com,https://www.linkedin.com/in/kendall-choi-1287,+1-415-555-0386,Active
+CRM-C-1289,CRM-A-0145,Marlowe Yamamoto,Marketing Lead,marlowe.yamamoto@crescent-ventures.com,https://www.linkedin.com/in/marlowe-yamamoto-1289,+1-415-555-0388,Active
+CRM-C-1291,CRM-A-0146,Onyx Mendez,CMO,onyx.mendez@harbor-software.com,https://www.linkedin.com/in/onyx-mendez-1291,+1-415-555-0390,Active
+CRM-C-1292,CRM-A-0146,Phoenix Kang,Growth Lead,phoenix.kang@harbor-software.com,https://www.linkedin.com/in/phoenix-kang-1292,+1-415-555-0391,Active
+CRM-C-1293,CRM-A-0147,Remy Eriksson,Performance Marketing Lead,remy.eriksson@granite-advisors.com,https://www.linkedin.com/in/remy-eriksson-1293,+1-415-555-0392,Active
+CRM-C-1295,CRM-A-0148,Toby Suzuki,Director Demand Gen,toby.suzuki@orbit-systems.com,https://www.linkedin.com/in/toby-suzuki-1295,+1-415-555-0394,Active
+CRM-C-1296,CRM-A-0148,Uma Tran,COO,uma.tran@orbit-systems.com,https://www.linkedin.com/in/uma-tran-1296,+1-415-555-0395,Active
+CRM-C-1297,CRM-A-0149,Winter Lam,Head of Growth,winter.lam@signal-digital.com,https://www.linkedin.com/in/winter-lam-1297,+1-415-555-0396,Active
+CRM-C-1299,CRM-A-0150,Yael Huang,Field Marketing Manager,yael.huang@evergreen-innovations.com,https://www.linkedin.com/in/yael-huang-1299,+1-415-555-0398,Active
+CRM-C-1301,CRM-A-0151,Aiden Yang,VP Sales Ops,aiden.yang@apex-logistics.com,https://www.linkedin.com/in/aiden-yang-1301,+1-415-555-0400,Active
+CRM-C-1303,CRM-A-0152,Cleo Xu,Head of RevOps,cleo.xu@nimbus-solutions.com,https://www.linkedin.com/in/cleo-xu-1303,+1-415-555-0402,Active
+CRM-C-1305,CRM-A-0153,Ellis Ma,Marketing Manager,ellis.ma@terra-labs.com,https://www.linkedin.com/in/ellis-ma-1305,+1-415-555-0404,Active
+CRM-C-1307,CRM-A-0154,Greer Guo,Head of Partnerships,greer.guo@cloudbridge-partners.com,https://www.linkedin.com/in/greer-guo-1307,+1-415-555-0406,Active
+CRM-C-1309,CRM-A-0155,Ivory Wang,Revenue Manager,ivory.wang@pinnacle-capital.com,https://www.linkedin.com/in/ivory-wang-1309,+1-415-555-0408,Active
+CRM-C-1311,CRM-A-0156,Kit Zhao,Digital Marketing Lead,kit.zhao@streamline-energy.com,https://www.linkedin.com/in/kit-zhao-1311,+1-415-555-0410,Active
+CRM-C-1313,CRM-A-0157,Milan Feng,Customer Success Lead,milan.feng@dataforge-corp.com,https://www.linkedin.com/in/milan-feng-1313,+1-415-555-0412,Active
+CRM-C-1314,CRM-A-0157,Nash Luo,GTM Strategist,nash.luo@dataforge-corp.com,https://www.linkedin.com/in/nash-luo-1314,+1-415-555-0413,Active
+CRM-C-1315,CRM-A-0158,Ori Xie,VP Product Marketing,ori.xie@nova-works.com,https://www.linkedin.com/in/ori-xie-1315,+1-415-555-0414,Active
+CRM-C-1317,CRM-A-0159,Raine Nguyen,Sales Operations Analyst,raine.nguyen@insightpeak-services.com,https://www.linkedin.com/in/raine-nguyen-1317,+1-415-555-0416,Active
+CRM-C-1319,CRM-A-0160,True Garcia,Growth Lead,true.garcia@oceanbase-industrial.com,https://www.linkedin.com/in/true-garcia-1319,+1-415-555-0418,Active
+CRM-C-1320,CRM-A-0160,Vesper Chen,Performance Marketing Lead,vesper.chen@oceanbase-industrial.com,https://www.linkedin.com/in/vesper-chen-1320,+1-415-555-0419,Active
+CRM-C-1321,CRM-A-0161,Avery Rivera,Performance Marketing Lead,avery.rivera@brightedge-cloud.com,https://www.linkedin.com/in/avery-rivera-1321,+1-415-555-0420,Active
+CRM-C-1322,CRM-A-0161,Jordan Morris,Digital Marketing Lead,jordan.morris@brightedge-cloud.com,https://www.linkedin.com/in/jordan-morris-1322,+1-415-555-0421,Active
+CRM-C-1323,CRM-A-0162,Taylor Walker,Director Demand Gen,taylor.walker@quantum-dynamics.com,https://www.linkedin.com/in/taylor-walker-1323,+1-415-555-0422,Active
+CRM-C-1324,CRM-A-0162,Riley Reed,Account Manager,riley.reed@quantum-dynamics.com,https://www.linkedin.com/in/riley-reed-1324,+1-415-555-0423,Active
+CRM-C-1325,CRM-A-0163,Parker Carter,Head of Partnerships,parker.carter@helix-research.com,https://www.linkedin.com/in/parker-carter-1325,+1-415-555-0424,Active
+CRM-C-1327,CRM-A-0164,Morgan Foster,Director of Sales,morgan.foster@vertex-data.com,https://www.linkedin.com/in/morgan-foster-1327,+1-415-555-0426,Active
+CRM-C-1328,CRM-A-0164,Casey Bennett,Head of Growth,casey.bennett@vertex-data.com,https://www.linkedin.com/in/casey-bennett-1328,+1-415-555-0427,Active
+CRM-C-1329,CRM-A-0165,Reese Kim,Chief Revenue Officer,reese.kim@clearpath-ai.com,https://www.linkedin.com/in/reese-kim-1329,+1-415-555-0428,Active
+CRM-C-1331,CRM-A-0166,Logan Wright,ABM Manager,logan.wright@ironclad-platforms.com,https://www.linkedin.com/in/logan-wright-1331,+1-415-555-0430,Active
+CRM-C-1333,CRM-A-0167,Dana Vasquez,Head of Partnerships,dana.vasquez@cascade-studios.com,https://www.linkedin.com/in/dana-vasquez-1333,+1-415-555-0432,Active
+CRM-C-1334,CRM-A-0167,Sam Lee,Brand Manager,sam.lee@cascade-studios.com,https://www.linkedin.com/in/sam-lee-1334,+1-415-555-0433,Active
+CRM-C-1335,CRM-A-0168,Alex Brooks,ABM Manager,alex.brooks@meridian-security.com,https://www.linkedin.com/in/alex-brooks-1335,+1-415-555-0434,Active
+CRM-C-1336,CRM-A-0168,Jamie Zhang,Director Demand Gen,jamie.zhang@meridian-security.com,https://www.linkedin.com/in/jamie-zhang-1336,+1-415-555-0435,Active
+CRM-C-1337,CRM-A-0169,Drew Murphy,Revenue Operations,drew.murphy@crimson-retail.com,https://www.linkedin.com/in/drew-murphy-1337,+1-415-555-0436,Active
+CRM-C-1339,CRM-A-0170,Cameron Fisher,Customer Success Lead,cameron.fisher@sapphire-technologies.com,https://www.linkedin.com/in/cameron-fisher-1339,+1-415-555-0438,Active
+CRM-C-1340,CRM-A-0170,Devon Hoffman,COO,devon.hoffman@sapphire-technologies.com,https://www.linkedin.com/in/devon-hoffman-1340,+1-415-555-0439,Active
+CRM-C-1341,CRM-A-0171,Emery Alvarez,GTM Strategist,emery.alvarez@ember-health.com,https://www.linkedin.com/in/emery-alvarez-1341,+1-415-555-0440,Active
+CRM-C-1342,CRM-A-0171,Finley Sato,Customer Success Lead,finley.sato@ember-health.com,https://www.linkedin.com/in/finley-sato-1342,+1-415-555-0441,Active
+CRM-C-1343,CRM-A-0172,Hayden Hart,Head of Growth,hayden.hart@frost-analytics.com,https://www.linkedin.com/in/hayden-hart-1343,+1-415-555-0442,Active
+CRM-C-1344,CRM-A-0172,Jesse Romano,CMO,jesse.romano@frost-analytics.com,https://www.linkedin.com/in/jesse-romano-1344,+1-415-555-0443,Active
+CRM-C-1345,CRM-A-0173,Kai Hayes,Revenue Operations,kai.hayes@cobalt-networks.com,https://www.linkedin.com/in/kai-hayes-1345,+1-415-555-0444,Active
+CRM-C-1347,CRM-A-0174,Micah Callahan,Revenue Manager,micah.callahan@zenith-group.com,https://www.linkedin.com/in/micah-callahan-1347,+1-415-555-0446,Active
+CRM-C-1348,CRM-A-0174,Noel Park,Head of RevOps,noel.park@zenith-group.com,https://www.linkedin.com/in/noel-park-1348,+1-415-555-0447,Active
+CRM-C-1349,CRM-A-0175,Oakley Singh,Growth Strategist,oakley.singh@atlas-ventures.com,https://www.linkedin.com/in/oakley-singh-1349,+1-415-555-0448,Active
+CRM-C-1351,CRM-A-0176,Regan Kowalski,Demand Gen Manager,regan.kowalski@prism-software.com,https://www.linkedin.com/in/regan-kowalski-1351,+1-415-555-0450,Active
+CRM-C-1353,CRM-A-0177,Tatum Ivanov,Digital Marketing Lead,tatum.ivanov@anchor-advisors.com,https://www.linkedin.com/in/tatum-ivanov-1353,+1-415-555-0452,Active
+CRM-C-1355,CRM-A-0178,Wren Schmidt,CMO,wren.schmidt@ridge-systems.com,https://www.linkedin.com/in/wren-schmidt-1355,+1-415-555-0454,Active
+CRM-C-1357,CRM-A-0179,Arden Okafor,Performance Marketing Lead,arden.okafor@beacon-digital.com,https://www.linkedin.com/in/arden-okafor-1357,+1-415-555-0456,Active
+CRM-C-1359,CRM-A-0180,Charlie Moreau,Senior Growth Manager,charlie.moreau@forge-innovations.com,https://www.linkedin.com/in/charlie-moreau-1359,+1-415-555-0458,Active
+CRM-C-1361,CRM-A-0181,Eden Costa,Director Demand Gen,eden.costa@lunar-logistics.com,https://www.linkedin.com/in/eden-costa-1361,+1-415-555-0460,Active
+CRM-C-1362,CRM-A-0181,Frankie Becker,Business Development,frankie.becker@lunar-logistics.com,https://www.linkedin.com/in/frankie-becker-1362,+1-415-555-0461,Active
+CRM-C-1363,CRM-A-0182,Gray Stein,Marketing Manager,gray.stein@stratos-solutions.com,https://www.linkedin.com/in/gray-stein-1363,+1-415-555-0462,Active
+CRM-C-1364,CRM-A-0182,Harley Novak,Head of Partnerships,harley.novak@stratos-solutions.com,https://www.linkedin.com/in/harley-novak-1364,+1-415-555-0463,Active
+CRM-C-1365,CRM-A-0183,Indigo Larsson,Sales Operations Analyst,indigo.larsson@pacific-labs.com,https://www.linkedin.com/in/indigo-larsson-1365,+1-415-555-0464,Active
+CRM-C-1366,CRM-A-0183,Jules Choi,VP Product Marketing,jules.choi@pacific-labs.com,https://www.linkedin.com/in/jules-choi-1366,+1-415-555-0465,Active
+CRM-C-1367,CRM-A-0184,Kendall Dubois,Director Demand Gen,kendall.dubois@sterling-partners.com,https://www.linkedin.com/in/kendall-dubois-1367,+1-415-555-0466,Active
+CRM-C-1369,CRM-A-0185,Marlowe Russo,Marketing Analyst,marlowe.russo@vanguard-capital.com,https://www.linkedin.com/in/marlowe-russo-1369,+1-415-555-0468,Active
+CRM-C-1371,CRM-A-0186,Onyx Kang,Customer Success Lead,onyx.kang@eclipse-energy.com,https://www.linkedin.com/in/onyx-kang-1371,+1-415-555-0470,Active
+CRM-C-1372,CRM-A-0186,Phoenix Eriksson,Business Development,phoenix.eriksson@eclipse-energy.com,https://www.linkedin.com/in/phoenix-eriksson-1372,+1-415-555-0471,Active
+CRM-C-1373,CRM-A-0187,Remy Volkov,SDR Manager,remy.volkov@polaris-corp.com,https://www.linkedin.com/in/remy-volkov-1373,+1-415-555-0472,Active
+CRM-C-1375,CRM-A-0188,Toby Tran,Director of Sales,toby.tran@onyx-works.com,https://www.linkedin.com/in/toby-tran-1375,+1-415-555-0474,Active
+CRM-C-1377,CRM-A-0189,Winter Wu,Revenue Manager,winter.wu@tidal-services.com,https://www.linkedin.com/in/winter-wu-1377,+1-415-555-0476,Active
+CRM-C-1379,CRM-A-0190,Yael Lin,Revenue Operations,yael.lin@radiant-industrial.com,https://www.linkedin.com/in/yael-lin-1379,+1-415-555-0478,Active
+CRM-C-1381,CRM-A-0191,Aiden Zhou,VP RevOps,aiden.zhou@horizon-cloud.com,https://www.linkedin.com/in/aiden-zhou-1381,+1-415-555-0480,Active
+CRM-C-1382,CRM-A-0191,Brynn Xu,VP RevOps,brynn.xu@horizon-cloud.com,https://www.linkedin.com/in/brynn-xu-1382,+1-415-555-0481,Active
+CRM-C-1383,CRM-A-0192,Cleo Sun,VP Sales Ops,cleo.sun@arrow-dynamics.com,https://www.linkedin.com/in/cleo-sun-1383,+1-415-555-0482,Active
+CRM-C-1385,CRM-A-0193,Ellis Hu,Head of RevOps,ellis.hu@nexus-research.com,https://www.linkedin.com/in/ellis-hu-1385,+1-415-555-0484,Active
+CRM-C-1386,CRM-A-0193,Fern Guo,Senior Growth Manager,fern.guo@nexus-research.com,https://www.linkedin.com/in/fern-guo-1386,+1-415-555-0485,Active
+CRM-C-1387,CRM-A-0194,Greer He,Director of Sales,greer.he@mosaic-data.com,https://www.linkedin.com/in/greer-he-1387,+1-415-555-0486,Active
+CRM-C-1389,CRM-A-0195,Ivory Li,Customer Success Lead,ivory.li@sable-ai.com,https://www.linkedin.com/in/ivory-li-1389,+1-415-555-0488,Active
+CRM-C-1391,CRM-A-0196,Kit Deng,Senior Growth Manager,kit.deng@opal-platforms.com,https://www.linkedin.com/in/kit-deng-1391,+1-415-555-0490,Active
+CRM-C-1392,CRM-A-0196,Lyric Feng,VP RevOps,lyric.feng@opal-platforms.com,https://www.linkedin.com/in/lyric-feng-1392,+1-415-555-0491,Active
+CRM-C-1393,CRM-A-0197,Milan Luo,VP RevOps,milan.luo@flint-studios.com,https://www.linkedin.com/in/milan-luo-1393,+1-415-555-0492,Active
+CRM-C-1395,CRM-A-0198,Ori Song,VP Sales Ops,ori.song@sequoia-security.com,https://www.linkedin.com/in/ori-song-1395,+1-415-555-0494,Active
+CRM-C-1396,CRM-A-0198,Pax Nguyen,Marketing Lead,pax.nguyen@sequoia-security.com,https://www.linkedin.com/in/pax-nguyen-1396,+1-415-555-0495,Active
+CRM-C-1397,CRM-A-0199,Raine Patel,VP Sales Ops,raine.patel@coral-retail.com,https://www.linkedin.com/in/raine-patel-1397,+1-415-555-0496,Active
+CRM-C-1398,CRM-A-0199,Sloane Garcia,Customer Success Lead,sloane.garcia@coral-retail.com,https://www.linkedin.com/in/sloane-garcia-1398,+1-415-555-0497,Active
+CRM-C-1399,CRM-A-0200,True Chen,SDR Manager,true.chen@ember-technologies.com,https://www.linkedin.com/in/true-chen-1399,+1-415-555-0498,Active
+CRM-C-1400,CRM-A-0200,Vesper Rivera,Performance Marketing Lead,vesper.rivera@ember-technologies.com,https://www.linkedin.com/in/vesper-rivera-1400,+1-415-555-0499,Active

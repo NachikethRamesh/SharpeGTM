@@ -1,0 +1,28 @@
+{
+  "payload_version": "v1",
+  "entity_type": "unresolved_account_candidate",
+  "candidate_id": 580360777446505789,
+  "candidate_company_name_raw": "Riviera Capital",
+  "candidate_company_name_normalized": "riviera capital",
+  "unresolved_actor_names": [
+    "Sloane Vance"
+  ],
+  "supporting_signal_summary": {
+    "post_like": 2,
+    "post_comment": 2
+  },
+  "strongest_signal_type": "post_like",
+  "recent_signal_count": 4,
+  "contributing_event_count": 4,
+  "weak_match_reason": "No deterministic contact or account match found",
+  "source_social_event_ids": [
+    80,
+    54,
+    37,
+    11
+  ],
+  "research_goal": "Identify likely company identity, official domain, recent initiatives, and GTM-relevant context for unresolved account candidate review.",
+  "source_system": "social-attribution-engine",
+  "selection_bucket": "unresolved_account_candidates",
+  "selection_reason": "Unresolved company candidate with 4 signals in 30d window, 2 strong signals, strongest=post_like. Weak-match context: No deterministic contact or account match found"
+}

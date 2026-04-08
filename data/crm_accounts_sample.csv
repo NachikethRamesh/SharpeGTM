@@ -1,0 +1,201 @@
+crm_account_id,company_name,domain,industry,employee_band,owner_name,lifecycle_stage,target_tier,status,last_activity_date
+CRM-A-0001,Northstar Analytics,northstar-analytics.com,BioTech,1-50,Leah Bennett,SQL,Tier 2,Active,2026-03-24
+CRM-A-0002,Summit Capital,summit-capital.com,Cybersecurity,1001-5000,Elena Voss,Lead,Tier 1,Active,2026-03-08
+CRM-A-0003,BluePeak Security,bluepeak-security.com,FinTech,51-200,Priya Sharma,Opportunity,Tier 2,Active,2026-03-26
+CRM-A-0004,Velocity Logistics,velocity-logistics.com,Healthcare,201-500,Iris Delgado,MQL,Tier 3,Active,2026-03-04
+CRM-A-0005,Crescent Data,crescent-data.com,Insurance,201-500,Lucas Webb,SQL,Tier 3,Prospecting,2026-03-18
+CRM-A-0006,Harbor Advisors,harbor-advisors.com,Cybersecurity,1001-5000,Nina Rahman,SQL,Tier 3,Active,2026-03-02
+CRM-A-0007,Granite Industrial,granite-industrial.com,Telecom,1-50,Elena Voss,SQL,Tier 2,Active,2026-03-06
+CRM-A-0008,Orbit Networks,orbit-networks.com,Aerospace,201-500,Caleb Morris,MQL,Tier 3,Active,2026-03-06
+CRM-A-0009,Signal Energy,signal-energy.com,BioTech,5001+,Priya Sharma,MQL,Tier 3,Active,2026-03-08
+CRM-A-0010,Evergreen Retail,evergreen-retail.com,Energy,1-50,Arjun Mehta,SQL,Tier 2,Prospecting,2026-03-13
+CRM-A-0011,Apex Solutions,apex-solutions.com,Energy,51-200,Arjun Mehta,SQL,Tier 3,Prospecting,2026-03-19
+CRM-A-0012,Nimbus AI,nimbus-ai.com,Data Infrastructure,1001-5000,Derek Chang,Lead,Tier 3,Active,2026-03-05
+CRM-A-0013,Terra Systems,terra-systems.com,Real Estate,501-1000,Lucas Webb,Opportunity,Tier 3,Active,2026-03-22
+CRM-A-0014,CloudBridge Cloud,cloudbridge-cloud.com,Construction,5001+,Marcus Cole,Lead,Tier 2,Active,2026-03-15
+CRM-A-0015,Pinnacle Group,pinnacle-group.com,HR Tech,51-200,Priya Sharma,Lead,Tier 3,Active,2026-03-27
+CRM-A-0016,StreamLine Corp,streamline-corp.com,Insurance,51-200,Priya Sharma,Lead,Tier 3,Prospecting,2026-03-01
+CRM-A-0017,DataForge Technologies,dataforge-technologies.com,Retail,51-200,Leah Bennett,MQL,Tier 3,Active,2026-03-03
+CRM-A-0018,Nova Labs,nova-labs.com,Construction,51-200,Iris Delgado,Opportunity,Tier 3,Active,2026-03-09
+CRM-A-0019,InsightPeak Platforms,insightpeak-platforms.com,Manufacturing,1001-5000,Arjun Mehta,SQL,Tier 2,Active,2026-03-15
+CRM-A-0020,OceanBase Digital,oceanbase-digital.com,Telecom,51-200,Caleb Morris,SQL,Tier 1,Active,2026-03-19
+CRM-A-0021,BrightEdge Dynamics,brightedge-dynamics.com,Media,5001+,Leah Bennett,MQL,Tier 1,Active,2026-03-28
+CRM-A-0022,Quantum Ventures,quantum-ventures.com,Telecom,201-500,Derek Chang,MQL,Tier 3,Prospecting,2026-03-08
+CRM-A-0023,Helix Works,helix-works.com,Logistics,1-50,Elena Voss,SQL,Tier 2,Prospecting,2026-03-28
+CRM-A-0024,Vertex Health,vertex-health.com,Real Estate,5001+,Marcus Cole,Lead,Tier 2,Active,2026-03-18
+CRM-A-0025,ClearPath Partners,clearpath-partners.com,Consulting,201-500,Derek Chang,MQL,Tier 3,Active,2026-03-15
+CRM-A-0026,Ironclad Studios,ironclad-studios.com,Financial Services,5001+,Priya Sharma,Lead,Tier 3,Active,2026-03-06
+CRM-A-0027,Cascade Innovations,cascade-innovations.com,Manufacturing,501-1000,Leah Bennett,MQL,Tier 2,Prospecting,2026-03-09
+CRM-A-0028,Meridian Research,meridian-research.com,EdTech,5001+,Priya Sharma,Opportunity,Tier 2,Active,2026-03-07
+CRM-A-0029,Crimson Software,crimson-software.com,Automotive,201-500,Leah Bennett,Lead,Tier 3,Active,2026-03-02
+CRM-A-0030,Sapphire Services,sapphire-services.com,Cybersecurity,1001-5000,Caleb Morris,MQL,Tier 2,Active,2026-03-19
+CRM-A-0031,Ember Analytics,ember-analytics.com,EdTech,5001+,Lucas Webb,SQL,Tier 3,Active,2026-03-22
+CRM-A-0032,Frost Capital,frost-capital.com,Real Estate,51-200,Nina Rahman,Opportunity,Tier 2,Active,2026-03-01
+CRM-A-0033,Cobalt Security,cobalt-security.com,Logistics,1-50,Priya Sharma,MQL,Tier 3,Active,2026-03-12
+CRM-A-0034,Zenith Logistics,zenith-logistics.com,Retail,51-200,Derek Chang,SQL,Tier 3,Active,2026-03-22
+CRM-A-0035,Atlas Data,atlas-data.com,Data Infrastructure,201-500,Caleb Morris,Lead,Tier 3,Active,2026-03-09
+CRM-A-0036,Prism Advisors,prism-advisors.com,Media,201-500,Arjun Mehta,SQL,Tier 3,Active,2026-03-28
+CRM-A-0037,Anchor Industrial,anchor-industrial.com,Energy,1-50,Leah Bennett,SQL,Tier 3,Active,2026-03-06
+CRM-A-0038,Ridge Networks,ridge-networks.com,FinTech,1-50,Caleb Morris,Lead,Tier 3,Active,2026-03-18
+CRM-A-0039,Beacon Energy,beacon-energy.com,CleanTech,1001-5000,Iris Delgado,Opportunity,Tier 1,Active,2026-03-12
+CRM-A-0040,Forge Retail,forge-retail.com,Manufacturing,5001+,Arjun Mehta,Lead,Tier 2,Prospecting,2026-03-20
+CRM-A-0041,Lunar Solutions,lunar-solutions.com,Consulting,501-1000,Leah Bennett,MQL,Tier 3,Active,2026-03-26
+CRM-A-0042,Stratos AI,stratos-ai.com,Consulting,5001+,Caleb Morris,Opportunity,Tier 3,Prospecting,2026-03-08
+CRM-A-0043,Pacific Systems,pacific-systems.com,Insurance,201-500,Arjun Mehta,MQL,Tier 1,Active,2026-03-13
+CRM-A-0044,Sterling Cloud,sterling-cloud.com,Construction,201-500,Marcus Cole,Opportunity,Tier 3,Active,2026-03-01
+CRM-A-0045,Vanguard Group,vanguard-group.com,Consulting,1001-5000,Nina Rahman,Lead,Tier 1,Prospecting,2026-03-12
+CRM-A-0046,Eclipse Corp,eclipse-corp.com,AgriTech,1001-5000,Caleb Morris,Opportunity,Tier 3,Active,2026-03-09
+CRM-A-0047,Polaris Technologies,polaris-technologies.com,Software,1001-5000,Priya Sharma,MQL,Tier 2,Active,2026-03-22
+CRM-A-0048,Onyx Labs,onyx-labs.com,Automotive,201-500,Priya Sharma,SQL,Tier 3,Active,2026-03-13
+CRM-A-0049,Tidal Platforms,tidal-platforms.com,Manufacturing,501-1000,Elena Voss,MQL,Tier 3,Active,2026-03-13
+CRM-A-0050,Radiant Digital,radiant-digital.com,Retail,201-500,Arjun Mehta,Opportunity,Tier 3,Active,2026-03-15
+CRM-A-0051,Horizon Dynamics,horizon-dynamics.com,HR Tech,501-1000,Iris Delgado,Lead,Tier 2,Active,2026-03-03
+CRM-A-0052,Arrow Ventures,arrow-ventures.com,Telecom,51-200,Iris Delgado,Lead,Tier 1,Prospecting,2026-03-20
+CRM-A-0053,Nexus Works,nexus-works.com,EdTech,5001+,Lucas Webb,MQL,Tier 3,Prospecting,2026-03-16
+CRM-A-0054,Mosaic Health,mosaic-health.com,BioTech,5001+,Leah Bennett,Lead,Tier 3,Active,2026-03-06
+CRM-A-0055,Sable Partners,sable-partners.com,Financial Services,1001-5000,Arjun Mehta,Lead,Tier 2,Prospecting,2026-03-22
+CRM-A-0056,Opal Studios,opal-studios.com,AgriTech,201-500,Derek Chang,Opportunity,Tier 3,Prospecting,2026-03-06
+CRM-A-0057,Flint Innovations,flint-innovations.com,Energy,51-200,Nina Rahman,Opportunity,Tier 3,Active,2026-03-15
+CRM-A-0058,Sequoia Research,sequoia-research.com,Telecom,201-500,Marcus Cole,SQL,Tier 3,Active,2026-03-05
+CRM-A-0059,Coral Software,coral-software.com,Media,51-200,Arjun Mehta,Lead,Tier 2,Active,2026-03-18
+CRM-A-0060,Ember Services,ember-services.com,Manufacturing,501-1000,Elena Voss,Lead,Tier 3,Prospecting,2026-03-16
+CRM-A-0061,Axiom Analytics,axiom-analytics.com,Retail,501-1000,Elena Voss,MQL,Tier 2,Active,2026-03-14
+CRM-A-0062,Keystone Capital,keystone-capital.com,Healthcare,5001+,Elena Voss,MQL,Tier 3,Active,2026-03-20
+CRM-A-0063,Basalt Security,basalt-security.com,CleanTech,1001-5000,Leah Bennett,Lead,Tier 3,Active,2026-03-28
+CRM-A-0064,Aether Logistics,aether-logistics.com,Energy,501-1000,Marcus Cole,MQL,Tier 2,Active,2026-03-25
+CRM-A-0065,Zephyr Data,zephyr-data.com,Energy,1-50,Derek Chang,Lead,Tier 3,Active,2026-03-12
+CRM-A-0066,Quartz Advisors,quartz-advisors.com,Construction,5001+,Leah Bennett,Lead,Tier 3,Active,2026-03-27
+CRM-A-0067,Lumen Industrial,lumen-industrial.com,Telecom,51-200,Derek Chang,Lead,Tier 3,Active,2026-03-15
+CRM-A-0068,Cirrus Networks,cirrus-networks.com,AgriTech,1001-5000,Caleb Morris,MQL,Tier 3,Active,2026-03-19
+CRM-A-0069,Borealis Energy,borealis-energy.com,CleanTech,5001+,Elena Voss,Opportunity,Tier 3,Active,2026-03-03
+CRM-A-0070,Solstice Retail,solstice-retail.com,Logistics,5001+,Nina Rahman,Lead,Tier 3,Active,2026-03-12
+CRM-A-0071,Northstar Cloud,northstar-cloud.com,Cybersecurity,1001-5000,Marcus Cole,Lead,Tier 3,Prospecting,2026-03-04
+CRM-A-0072,Summit Dynamics,summit-dynamics.com,BioTech,501-1000,Iris Delgado,Opportunity,Tier 2,Active,2026-03-20
+CRM-A-0073,BluePeak Research,bluepeak-research.com,LegalTech,501-1000,Lucas Webb,SQL,Tier 2,Active,2026-03-27
+CRM-A-0074,Velocity Data,velocity-data.com,Telecom,501-1000,Lucas Webb,Opportunity,Tier 2,Prospecting,2026-03-28
+CRM-A-0075,Crescent AI,crescent-ai.com,Manufacturing,201-500,Nina Rahman,SQL,Tier 2,Active,2026-03-18
+CRM-A-0076,Harbor Platforms,harbor-platforms.com,Cybersecurity,51-200,Elena Voss,Opportunity,Tier 3,Active,2026-03-23
+CRM-A-0077,Granite Studios,granite-studios.com,LegalTech,1-50,Caleb Morris,SQL,Tier 2,Active,2026-03-10
+CRM-A-0078,Orbit Security,orbit-security.com,FinTech,1001-5000,Marcus Cole,Opportunity,Tier 3,Active,2026-03-12
+CRM-A-0079,Signal Retail,signal-retail.com,Energy,51-200,Caleb Morris,MQL,Tier 2,Active,2026-03-07
+CRM-A-0080,Evergreen Technologies,evergreen-technologies.com,Energy,5001+,Lucas Webb,SQL,Tier 3,Active,2026-03-10
+CRM-A-0081,Apex Health,apex-health.com,Retail,1-50,Priya Sharma,MQL,Tier 2,Active,2026-03-18
+CRM-A-0082,Nimbus Analytics,nimbus-analytics.com,BioTech,501-1000,Caleb Morris,Lead,Tier 3,Prospecting,2026-03-16
+CRM-A-0083,Terra Networks,terra-networks.com,Financial Services,201-500,Derek Chang,Lead,Tier 3,Prospecting,2026-03-16
+CRM-A-0084,CloudBridge Group,cloudbridge-group.com,Data Infrastructure,51-200,Lucas Webb,SQL,Tier 1,Active,2026-03-04
+CRM-A-0085,Pinnacle Ventures,pinnacle-ventures.com,AgriTech,1001-5000,Lucas Webb,MQL,Tier 3,Prospecting,2026-03-15
+CRM-A-0086,StreamLine Software,streamline-software.com,Retail,1001-5000,Lucas Webb,Lead,Tier 3,Active,2026-03-25
+CRM-A-0087,DataForge Advisors,dataforge-advisors.com,Energy,5001+,Caleb Morris,MQL,Tier 2,Active,2026-03-06
+CRM-A-0088,Nova Systems,nova-systems.com,Media,1001-5000,Derek Chang,SQL,Tier 1,Active,2026-03-23
+CRM-A-0089,InsightPeak Digital,insightpeak-digital.com,Cybersecurity,5001+,Arjun Mehta,SQL,Tier 3,Active,2026-03-14
+CRM-A-0090,OceanBase Innovations,oceanbase-innovations.com,BioTech,51-200,Nina Rahman,MQL,Tier 1,Active,2026-03-26
+CRM-A-0091,BrightEdge Logistics,brightedge-logistics.com,Retail,501-1000,Caleb Morris,Opportunity,Tier 3,Prospecting,2026-03-09
+CRM-A-0092,Quantum Solutions,quantum-solutions.com,LegalTech,1-50,Lucas Webb,Lead,Tier 3,Active,2026-03-20
+CRM-A-0093,Helix Labs,helix-labs.com,Telecom,5001+,Lucas Webb,Lead,Tier 3,Active,2026-03-19
+CRM-A-0094,Vertex Partners,vertex-partners.com,MarTech,1001-5000,Derek Chang,SQL,Tier 2,Prospecting,2026-03-21
+CRM-A-0095,ClearPath Capital,clearpath-capital.com,Insurance,501-1000,Marcus Cole,SQL,Tier 3,Active,2026-03-11
+CRM-A-0096,Ironclad Energy,ironclad-energy.com,Retail,5001+,Elena Voss,Lead,Tier 2,Active,2026-03-09
+CRM-A-0097,Cascade Corp,cascade-corp.com,HR Tech,1-50,Priya Sharma,Opportunity,Tier 2,Active,2026-03-17
+CRM-A-0098,Meridian Works,meridian-works.com,BioTech,501-1000,Leah Bennett,MQL,Tier 2,Active,2026-03-10
+CRM-A-0099,Crimson Services,crimson-services.com,Logistics,1-50,Lucas Webb,MQL,Tier 3,Active,2026-03-18
+CRM-A-0100,Sapphire Industrial,sapphire-industrial.com,Cybersecurity,51-200,Caleb Morris,Opportunity,Tier 3,Active,2026-03-16
+CRM-A-0101,Ember Cloud,ember-cloud.com,Media,201-500,Elena Voss,Opportunity,Tier 3,Active,2026-03-15
+CRM-A-0102,Frost Dynamics,frost-dynamics.com,Manufacturing,1001-5000,Priya Sharma,MQL,Tier 3,Active,2026-03-25
+CRM-A-0103,Cobalt Research,cobalt-research.com,HR Tech,201-500,Leah Bennett,SQL,Tier 3,Prospecting,2026-03-28
+CRM-A-0104,Zenith Data,zenith-data.com,MarTech,201-500,Marcus Cole,Opportunity,Tier 2,Active,2026-03-28
+CRM-A-0105,Atlas AI,atlas-ai.com,CleanTech,501-1000,Arjun Mehta,Opportunity,Tier 1,Prospecting,2026-03-23
+CRM-A-0106,Prism Platforms,prism-platforms.com,Aerospace,5001+,Iris Delgado,Opportunity,Tier 3,Active,2026-03-17
+CRM-A-0107,Anchor Studios,anchor-studios.com,LegalTech,1-50,Priya Sharma,Opportunity,Tier 1,Active,2026-03-14
+CRM-A-0108,Ridge Security,ridge-security.com,MarTech,201-500,Marcus Cole,Opportunity,Tier 3,Active,2026-03-28
+CRM-A-0109,Beacon Retail,beacon-retail.com,Healthcare,5001+,Derek Chang,Lead,Tier 3,Active,2026-03-21
+CRM-A-0110,Forge Technologies,forge-technologies.com,Automotive,1-50,Elena Voss,Lead,Tier 3,Active,2026-03-15
+CRM-A-0111,Lunar Health,lunar-health.com,Software,1-50,Marcus Cole,Lead,Tier 2,Active,2026-03-14
+CRM-A-0112,Stratos Analytics,stratos-analytics.com,EdTech,1001-5000,Iris Delgado,MQL,Tier 2,Prospecting,2026-03-20
+CRM-A-0113,Pacific Networks,pacific-networks.com,Telecom,501-1000,Nina Rahman,Opportunity,Tier 2,Active,2026-03-26
+CRM-A-0114,Sterling Group,sterling-group.com,Aerospace,1001-5000,Iris Delgado,Lead,Tier 2,Active,2026-03-19
+CRM-A-0115,Vanguard Ventures,vanguard-ventures.com,Media,201-500,Derek Chang,SQL,Tier 2,Prospecting,2026-03-28
+CRM-A-0116,Eclipse Software,eclipse-software.com,Real Estate,1001-5000,Marcus Cole,SQL,Tier 3,Active,2026-03-01
+CRM-A-0117,Polaris Advisors,polaris-advisors.com,Software,1001-5000,Leah Bennett,Opportunity,Tier 3,Active,2026-03-25
+CRM-A-0118,Onyx Systems,onyx-systems.com,BioTech,51-200,Lucas Webb,SQL,Tier 3,Active,2026-03-21
+CRM-A-0119,Tidal Digital,tidal-digital.com,Retail,501-1000,Leah Bennett,SQL,Tier 3,Active,2026-03-10
+CRM-A-0120,Radiant Innovations,radiant-innovations.com,Consulting,51-200,Iris Delgado,SQL,Tier 3,Active,2026-03-27
+CRM-A-0121,Horizon Logistics,horizon-logistics.com,Retail,5001+,Marcus Cole,Lead,Tier 2,Active,2026-03-05
+CRM-A-0122,Arrow Solutions,arrow-solutions.com,FinTech,201-500,Caleb Morris,Opportunity,Tier 1,Active,2026-03-15
+CRM-A-0123,Nexus Labs,nexus-labs.com,CleanTech,501-1000,Marcus Cole,Lead,Tier 3,Prospecting,2026-03-01
+CRM-A-0124,Mosaic Partners,mosaic-partners.com,AgriTech,51-200,Caleb Morris,Opportunity,Tier 3,Active,2026-03-21
+CRM-A-0125,Sable Capital,sable-capital.com,Financial Services,1-50,Nina Rahman,Opportunity,Tier 1,Active,2026-03-18
+CRM-A-0126,Opal Energy,opal-energy.com,Insurance,5001+,Priya Sharma,Opportunity,Tier 3,Active,2026-03-14
+CRM-A-0127,Flint Corp,flint-corp.com,Energy,1-50,Marcus Cole,MQL,Tier 2,Active,2026-03-28
+CRM-A-0128,Sequoia Works,sequoia-works.com,FinTech,5001+,Marcus Cole,Lead,Tier 2,Active,2026-03-04
+CRM-A-0129,Coral Services,coral-services.com,Aerospace,51-200,Lucas Webb,Lead,Tier 1,Active,2026-03-08
+CRM-A-0130,Ember Industrial,ember-industrial.com,Cybersecurity,1001-5000,Arjun Mehta,MQL,Tier 3,Active,2026-03-11
+CRM-A-0131,Axiom Cloud,axiom-cloud.com,Data Infrastructure,51-200,Priya Sharma,SQL,Tier 3,Active,2026-03-22
+CRM-A-0132,Keystone Dynamics,keystone-dynamics.com,Insurance,51-200,Lucas Webb,SQL,Tier 1,Active,2026-03-02
+CRM-A-0133,Basalt Research,basalt-research.com,HR Tech,1-50,Caleb Morris,Opportunity,Tier 2,Active,2026-03-17
+CRM-A-0134,Aether Data,aether-data.com,HR Tech,51-200,Lucas Webb,Lead,Tier 3,Active,2026-03-15
+CRM-A-0135,Zephyr AI,zephyr-ai.com,MarTech,501-1000,Elena Voss,Lead,Tier 2,Prospecting,2026-03-03
+CRM-A-0136,Quartz Platforms,quartz-platforms.com,Cybersecurity,51-200,Nina Rahman,SQL,Tier 2,Active,2026-03-15
+CRM-A-0137,Lumen Studios,lumen-studios.com,Logistics,5001+,Caleb Morris,MQL,Tier 2,Active,2026-03-14
+CRM-A-0138,Cirrus Security,cirrus-security.com,Real Estate,501-1000,Caleb Morris,SQL,Tier 2,Active,2026-03-12
+CRM-A-0139,Borealis Retail,borealis-retail.com,Cybersecurity,1-50,Caleb Morris,Opportunity,Tier 1,Active,2026-03-26
+CRM-A-0140,Solstice Technologies,solstice-technologies.com,CleanTech,1001-5000,Priya Sharma,SQL,Tier 3,Prospecting,2026-03-12
+CRM-A-0141,Northstar Health,northstar-health.com,Retail,1001-5000,Nina Rahman,SQL,Tier 1,Active,2026-03-05
+CRM-A-0142,Summit Analytics,summit-analytics.com,Insurance,1001-5000,Marcus Cole,Lead,Tier 3,Active,2026-03-26
+CRM-A-0143,BluePeak Networks,bluepeak-networks.com,Construction,1001-5000,Lucas Webb,Lead,Tier 3,Active,2026-03-01
+CRM-A-0144,Velocity Group,velocity-group.com,Healthcare,201-500,Leah Bennett,MQL,Tier 3,Prospecting,2026-03-03
+CRM-A-0145,Crescent Ventures,crescent-ventures.com,Cybersecurity,5001+,Priya Sharma,MQL,Tier 2,Prospecting,2026-03-11
+CRM-A-0146,Harbor Software,harbor-software.com,Automotive,201-500,Lucas Webb,Lead,Tier 3,Active,2026-03-06
+CRM-A-0147,Granite Advisors,granite-advisors.com,Energy,501-1000,Elena Voss,Opportunity,Tier 3,Prospecting,2026-03-09
+CRM-A-0148,Orbit Systems,orbit-systems.com,Logistics,201-500,Elena Voss,Lead,Tier 2,Prospecting,2026-03-17
+CRM-A-0149,Signal Digital,signal-digital.com,Real Estate,1001-5000,Leah Bennett,Lead,Tier 2,Active,2026-03-25
+CRM-A-0150,Evergreen Innovations,evergreen-innovations.com,Retail,201-500,Caleb Morris,Lead,Tier 2,Prospecting,2026-03-06
+CRM-A-0151,Apex Logistics,apex-logistics.com,Media,51-200,Priya Sharma,SQL,Tier 1,Active,2026-03-14
+CRM-A-0152,Nimbus Solutions,nimbus-solutions.com,Healthcare,1001-5000,Elena Voss,Opportunity,Tier 3,Prospecting,2026-03-10
+CRM-A-0153,Terra Labs,terra-labs.com,Healthcare,51-200,Lucas Webb,Opportunity,Tier 3,Active,2026-03-03
+CRM-A-0154,CloudBridge Partners,cloudbridge-partners.com,Telecom,501-1000,Lucas Webb,Opportunity,Tier 3,Prospecting,2026-03-28
+CRM-A-0155,Pinnacle Capital,pinnacle-capital.com,Telecom,201-500,Iris Delgado,Lead,Tier 3,Active,2026-03-17
+CRM-A-0156,StreamLine Energy,streamline-energy.com,Insurance,5001+,Iris Delgado,MQL,Tier 1,Active,2026-03-07
+CRM-A-0157,DataForge Corp,dataforge-corp.com,Construction,5001+,Caleb Morris,MQL,Tier 3,Prospecting,2026-03-15
+CRM-A-0158,Nova Works,nova-works.com,BioTech,5001+,Lucas Webb,SQL,Tier 3,Active,2026-03-05
+CRM-A-0159,InsightPeak Services,insightpeak-services.com,LegalTech,5001+,Nina Rahman,SQL,Tier 3,Active,2026-03-17
+CRM-A-0160,OceanBase Industrial,oceanbase-industrial.com,LegalTech,1-50,Leah Bennett,SQL,Tier 3,Active,2026-03-21
+CRM-A-0161,BrightEdge Cloud,brightedge-cloud.com,Real Estate,501-1000,Lucas Webb,Lead,Tier 2,Active,2026-03-11
+CRM-A-0162,Quantum Dynamics,quantum-dynamics.com,Financial Services,501-1000,Caleb Morris,SQL,Tier 3,Active,2026-03-17
+CRM-A-0163,Helix Research,helix-research.com,Media,501-1000,Derek Chang,MQL,Tier 2,Active,2026-03-13
+CRM-A-0164,Vertex Data,vertex-data.com,Aerospace,1001-5000,Leah Bennett,SQL,Tier 1,Active,2026-03-18
+CRM-A-0165,ClearPath AI,clearpath-ai.com,Automotive,5001+,Lucas Webb,MQL,Tier 2,Active,2026-03-12
+CRM-A-0166,Ironclad Platforms,ironclad-platforms.com,Data Infrastructure,1001-5000,Caleb Morris,SQL,Tier 3,Active,2026-03-27
+CRM-A-0167,Cascade Studios,cascade-studios.com,Cybersecurity,5001+,Elena Voss,SQL,Tier 1,Active,2026-03-06
+CRM-A-0168,Meridian Security,meridian-security.com,Manufacturing,51-200,Iris Delgado,MQL,Tier 1,Active,2026-03-17
+CRM-A-0169,Crimson Retail,crimson-retail.com,Aerospace,201-500,Lucas Webb,MQL,Tier 3,Active,2026-03-06
+CRM-A-0170,Sapphire Technologies,sapphire-technologies.com,Automotive,501-1000,Leah Bennett,Opportunity,Tier 2,Active,2026-03-15
+CRM-A-0171,Ember Health,ember-health.com,FinTech,51-200,Nina Rahman,Opportunity,Tier 3,Active,2026-03-12
+CRM-A-0172,Frost Analytics,frost-analytics.com,LegalTech,201-500,Elena Voss,Opportunity,Tier 3,Active,2026-03-26
+CRM-A-0173,Cobalt Networks,cobalt-networks.com,BioTech,501-1000,Marcus Cole,Lead,Tier 3,Active,2026-03-10
+CRM-A-0174,Zenith Group,zenith-group.com,Energy,501-1000,Priya Sharma,MQL,Tier 3,Active,2026-03-08
+CRM-A-0175,Atlas Ventures,atlas-ventures.com,EdTech,1-50,Elena Voss,SQL,Tier 2,Active,2026-03-12
+CRM-A-0176,Prism Software,prism-software.com,Logistics,5001+,Marcus Cole,MQL,Tier 1,Active,2026-03-27
+CRM-A-0177,Anchor Advisors,anchor-advisors.com,Construction,5001+,Derek Chang,Opportunity,Tier 3,Active,2026-03-01
+CRM-A-0178,Ridge Systems,ridge-systems.com,FinTech,5001+,Lucas Webb,Opportunity,Tier 1,Active,2026-03-08
+CRM-A-0179,Beacon Digital,beacon-digital.com,Telecom,501-1000,Lucas Webb,Opportunity,Tier 1,Prospecting,2026-03-20
+CRM-A-0180,Forge Innovations,forge-innovations.com,CleanTech,51-200,Iris Delgado,SQL,Tier 2,Active,2026-03-08
+CRM-A-0181,Lunar Logistics,lunar-logistics.com,Aerospace,5001+,Caleb Morris,SQL,Tier 1,Active,2026-03-13
+CRM-A-0182,Stratos Solutions,stratos-solutions.com,Insurance,201-500,Leah Bennett,SQL,Tier 3,Active,2026-03-08
+CRM-A-0183,Pacific Labs,pacific-labs.com,Data Infrastructure,1-50,Marcus Cole,SQL,Tier 3,Active,2026-03-27
+CRM-A-0184,Sterling Partners,sterling-partners.com,BioTech,51-200,Iris Delgado,Lead,Tier 3,Prospecting,2026-03-02
+CRM-A-0185,Vanguard Capital,vanguard-capital.com,Manufacturing,1-50,Marcus Cole,SQL,Tier 3,Prospecting,2026-03-09
+CRM-A-0186,Eclipse Energy,eclipse-energy.com,Retail,201-500,Leah Bennett,SQL,Tier 2,Active,2026-03-14
+CRM-A-0187,Polaris Corp,polaris-corp.com,Healthcare,51-200,Derek Chang,Opportunity,Tier 2,Active,2026-03-26
+CRM-A-0188,Onyx Works,onyx-works.com,Cybersecurity,501-1000,Lucas Webb,MQL,Tier 3,Active,2026-03-04
+CRM-A-0189,Tidal Services,tidal-services.com,Retail,501-1000,Lucas Webb,Opportunity,Tier 2,Prospecting,2026-03-12
+CRM-A-0190,Radiant Industrial,radiant-industrial.com,AgriTech,501-1000,Nina Rahman,Lead,Tier 1,Prospecting,2026-03-12
+CRM-A-0191,Horizon Cloud,horizon-cloud.com,Software,51-200,Lucas Webb,Opportunity,Tier 1,Active,2026-03-08
+CRM-A-0192,Arrow Dynamics,arrow-dynamics.com,Real Estate,1001-5000,Leah Bennett,MQL,Tier 3,Active,2026-03-12
+CRM-A-0193,Nexus Research,nexus-research.com,CleanTech,51-200,Priya Sharma,SQL,Tier 2,Active,2026-03-08
+CRM-A-0194,Mosaic Data,mosaic-data.com,MarTech,1001-5000,Elena Voss,Lead,Tier 2,Active,2026-03-23
+CRM-A-0195,Sable AI,sable-ai.com,Media,501-1000,Arjun Mehta,Lead,Tier 1,Active,2026-03-15
+CRM-A-0196,Opal Platforms,opal-platforms.com,Cybersecurity,5001+,Marcus Cole,SQL,Tier 3,Active,2026-03-10
+CRM-A-0197,Flint Studios,flint-studios.com,HR Tech,51-200,Caleb Morris,MQL,Tier 3,Active,2026-03-26
+CRM-A-0198,Sequoia Security,sequoia-security.com,FinTech,1001-5000,Marcus Cole,Opportunity,Tier 3,Active,2026-03-20
+CRM-A-0199,Coral Retail,coral-retail.com,Real Estate,5001+,Derek Chang,Opportunity,Tier 3,Active,2026-03-05
+CRM-A-0200,Ember Technologies,ember-technologies.com,LegalTech,5001+,Priya Sharma,SQL,Tier 1,Active,2026-03-25

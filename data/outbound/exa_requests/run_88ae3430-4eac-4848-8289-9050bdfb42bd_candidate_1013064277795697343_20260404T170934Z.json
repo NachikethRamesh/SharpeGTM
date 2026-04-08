@@ -1,0 +1,28 @@
+{
+  "payload_version": "v1",
+  "entity_type": "unresolved_account_candidate",
+  "candidate_id": 1013064277795697343,
+  "candidate_company_name_raw": "Ironwood Tech",
+  "candidate_company_name_normalized": "ironwood tech",
+  "unresolved_actor_names": [
+    "Raine Kelly"
+  ],
+  "supporting_signal_summary": {
+    "post_comment": 2,
+    "post_like": 2
+  },
+  "strongest_signal_type": "post_comment",
+  "recent_signal_count": 4,
+  "contributing_event_count": 4,
+  "weak_match_reason": "No deterministic contact or account match found",
+  "source_social_event_ids": [
+    53,
+    68,
+    10,
+    25
+  ],
+  "research_goal": "Identify likely company identity, official domain, recent initiatives, and GTM-relevant context for unresolved account candidate review.",
+  "source_system": "social-attribution-engine",
+  "selection_bucket": "unresolved_account_candidates",
+  "selection_reason": "Unresolved company candidate with 4 signals in 30d window, 2 strong signals, strongest=post_comment. Weak-match context: No deterministic contact or account match found"
+}

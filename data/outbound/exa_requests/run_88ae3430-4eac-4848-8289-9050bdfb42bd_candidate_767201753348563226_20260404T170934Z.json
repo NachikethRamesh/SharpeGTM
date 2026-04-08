@@ -1,0 +1,28 @@
+{
+  "payload_version": "v1",
+  "entity_type": "unresolved_account_candidate",
+  "candidate_id": 767201753348563226,
+  "candidate_company_name_raw": "Cobblestone Group",
+  "candidate_company_name_normalized": "cobblestone group",
+  "unresolved_actor_names": [
+    "Lyric Duval"
+  ],
+  "supporting_signal_summary": {
+    "post_comment": 2,
+    "post_like": 2
+  },
+  "strongest_signal_type": "post_comment",
+  "recent_signal_count": 4,
+  "contributing_event_count": 4,
+  "weak_match_reason": "No deterministic contact or account match found",
+  "source_social_event_ids": [
+    59,
+    16,
+    72,
+    29
+  ],
+  "research_goal": "Identify likely company identity, official domain, recent initiatives, and GTM-relevant context for unresolved account candidate review.",
+  "source_system": "social-attribution-engine",
+  "selection_bucket": "unresolved_account_candidates",
+  "selection_reason": "Unresolved company candidate with 4 signals in 30d window, 2 strong signals, strongest=post_comment. Weak-match context: No deterministic contact or account match found"
+}
